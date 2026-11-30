@@ -1,0 +1,14 @@
+{
+  "appId": "com.apkpro.sana_mlsqat_watsab",
+  "appName": "صانع ملصقات واتساب ",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
